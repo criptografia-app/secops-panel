@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CRIPTOGRAFIA SecOps Panel — Demo</title>
+  <meta name="description" content="Static demo dashboard for AI startups: logs, token costs, anomalies and key usage. All data shown is demo data.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">CRIPTOGRAFIA</p>
+      <h1>SecOps Panel <span class="badge badge-beta">BETA / DEMO</span></h1>
+      <p class="subtitle">AI-agent security visibility for startups — logs, token costs, anomalies, key usage.</p>
+    </div>
+    <div class="demo-banner" role="note" aria-label="Demo data notice">
+      <strong>DEMO DATA</strong>
+      <span>Every number, log line and key below is fictional sample data. No live system is connected.</span>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="kpi-heading">
+      <h2 id="kpi-heading" class="visually-hidden">Key indicators (demo data)</h2>
+      <div id="kpis" class="kpi-grid"></div>
+    </section>
+
+    <section class="grid-2">
+      <article class="panel" aria-labelledby="cost-heading">
+        <div class="panel-head">
+          <h2 id="cost-heading">Token cost — last 7 days</h2>
+          <span class="badge">DEMO DATA</span>
+        </div>
+        <div id="cost-chart" role="img" aria-label="Bar chart of fictional daily token cost for the last seven days"></div>
+        <p class="hint">Spikes are where runaway agents and prompt-injection loops hide. The paid panel alerts on them in real time.</p>
+      </article>
+
+      <article class="panel" aria-labelledby="anomaly-heading">
+        <div class="panel-head">
+          <h2 id="anomaly-heading">Anomalies</h2>
+          <span class="badge">DEMO DATA</span>
+        </div>
+        <ul id="anomalies" class="anomaly-list"></ul>
+      </article>
+    </section>
+
+    <section class="panel" aria-labelledby="keys-heading">
+      <div class="panel-head">
+        <h2 id="keys-heading">API key usage</h2>
+        <span class="badge">DEMO DATA — fake key names only, no real keys</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Key (fake name)</th><th scope="col">Scope</th><th scope="col">Requests (24h)</th><th scope="col">Quota used</th><th scope="col">Last seen</th><th scope="col">Status</th></tr>
+          </thead>
+          <tbody id="keys-body"></tbody>
+        </table>
+      </div>
+      <p class="hint">Least-privilege scopes, per-key quotas and instant revocation are the difference between a leak and an incident.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="logs-heading">
+      <div class="panel-head">
+        <h2 id="logs-heading">Agent / API logs</h2>
+        <span class="badge">DEMO DATA</span>
+      </div>
+      <div class="log-controls">
+        <label>Level
+          <select id="log-level">
+            <option value="all">All levels</option>
+            <option value="info">info</option>
+            <option value="warn">warn</option>
+            <option value="error">error</option>
+          </select>
+        </label>
+        <label>Search
+          <input id="log-search" type="search" placeholder="e.g. agent, 429, injection" autocomplete="off">
+        </label>
+        <span id="log-count" class="hint" aria-live="polite"></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Time (demo)</th><th scope="col">Level</th><th scope="col">Service</th><th scope="col">Message</th></tr>
+          </thead>
+          <tbody id="logs-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel cta" aria-labelledby="cta-heading">
+      <h2 id="cta-heading">Want this on your real agents?</h2>
+      <p>This static demo is free and open source (MIT). The paid CRIPTOGRAFIA SecOps panel connects to your stack, adds alerting, key governance and an audit trail — currently in beta, pre-revenue, no client logos to show you yet. Honest beta, built with early users.</p>
+      <p>
+        <a class="button" href="https://criptografia.app">criptografia.app</a>
+        <a class="button button-ghost" href="mailto:marco@criptografia.app">marco@criptografia.app</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>CRIPTOGRAFIA SecOps Panel demo · MIT licensed · All data on this page is fictional DEMO DATA.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local env / secrets — never commit real keys
+.env
+.env.*
+*.key
+*.pem
+
+# Build / dependency artifacts (none needed for this static demo)
+node_modules/
+dist/
