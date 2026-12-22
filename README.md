@@ -164,6 +164,23 @@ an audit trail.
 No dates are promised here — this is beta, and we would rather ship than
 announce.
 
+## Run with Docker
+
+Nothing to install locally. Every push to `main` publishes a multi-arch image
+(amd64 and arm64): unprivileged nginx on port 8080, strict Content-Security-Policy,
+demo data only.
+
+- `ghcr.io/criptografia-app/secops-panel`
+- `criptografia/secops-panel` on Docker Hub
+
+```bash
+docker run --rm -p 8080:8080 ghcr.io/criptografia-app/secops-panel
+# open http://localhost:8080
+```
+
+`docker build --target test .` checks the nginx config; CI also serves the page
+and checks the security headers on every push and pull request.
+
 ## FAQ
 
 **Is any of this data real?**
