@@ -9,7 +9,7 @@
 <p align="center"><strong>Logs, token costs, anomalies and API keys. One panel.</strong><br>
 Static demo of the security visibility an AI startup needs once agents touch production. Demo data, clearly labeled, works offline.</p>
 
-<p align="center">![status: beta · pre-revenue](https://img.shields.io/badge/status-beta%20%C2%B7%20pre-revenue-e09040?style=flat-square&labelColor=04060a) ![demo: data labeled](https://img.shields.io/badge/demo-data%20labeled-e09040?style=flat-square&labelColor=04060a) ![stack: no build · no CDN](https://img.shields.io/badge/stack-no%20build%20%C2%B7%20no%20CDN-19f59a?style=flat-square&labelColor=04060a) ![offline: works](https://img.shields.io/badge/offline-works-3776AB?style=flat-square&labelColor=04060a) ![license: MIT](https://img.shields.io/badge/license-MIT-c8a448?style=flat-square&labelColor=04060a)</p>
+<p align="center"><img alt="status: beta · pre-revenue" src="https://img.shields.io/badge/status-beta%20%C2%B7%20pre-revenue-e09040?style=flat-square&labelColor=04060a"> <img alt="demo: data labeled" src="https://img.shields.io/badge/demo-data%20labeled-e09040?style=flat-square&labelColor=04060a"> <img alt="stack: no build · no CDN" src="https://img.shields.io/badge/stack-no%20build%20%C2%B7%20no%20CDN-19f59a?style=flat-square&labelColor=04060a"> <img alt="offline: works" src="https://img.shields.io/badge/offline-works-3776AB?style=flat-square&labelColor=04060a"> <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-c8a448?style=flat-square&labelColor=04060a"></p>
 
 <p align="center">
   <a href="https://criptografia.app"><strong>criptografia.app</strong></a> ·
