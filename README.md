@@ -164,22 +164,40 @@ an audit trail.
 No dates are promised here — this is beta, and we would rather ship than
 announce.
 
-## Run with Docker
+## Research alignment — Anthropic `crypto-notes`
 
-Nothing to install locally. Every push to `main` publishes a multi-arch image
-(amd64 and arm64): unprivileged nginx on port 8080, strict Content-Security-Policy,
-demo data only.
+In December 2026 Anthropic published
+[`crypto-notes`](https://github.com/anthropics/crypto-notes), a public set of
+cryptography research notes (rough, unpolished, CC0/MIT). We track it because
+it works on exactly the problems CRIPTOGRAFIA builds for: post-quantum
+signatures, threshold signing, and what happens to custody when the
+cryptography changes underneath it.
 
-- `ghcr.io/criptografia-app/secops-panel`
-- `criptografia/secops-panel` on Docker Hub
+**Honest framing:** the constructions below are *research we align our
+roadmap with* — they are **not implemented in this tool today**, and nothing
+here is an endorsement by Anthropic. Where a note maps to something this
+tool already does, we say so; where it is future work, we say that too.
 
-```bash
-docker run --rm -p 8080:8080 ghcr.io/criptografia-app/secops-panel
-# open http://localhost:8080
-```
+SecOps Panel is a static, offline demo dashboard — every number is
+labelled DEMO DATA, no live system is connected. The `crypto-notes`
+alignment is about what the real panel behind this demo must show:
 
-`docker build --target test .` checks the nginx config; CI also serves the page
-and checks the security headers on every push and pull request.
+- [000014 — Standards](https://github.com/anthropics/crypto-notes/blob/main/notes/000014-standards/README.md) and
+  [000003 — Fast ML-KEM / ML-DSA](https://github.com/anthropics/crypto-notes/blob/main/notes/000003-fast-mlkem-mldsa/README.md) — a security
+  panel for the post-quantum transition needs a crypto-inventory view:
+  which systems still run RSA/ECDSA, which have migrated to FIPS 203/204,
+  and what the 2030/2035 deadlines do to each. That inventory view (fed
+  by [pqc-scan](https://github.com/criptografia-app/pqc-scan) /
+  [pqc-roadmap](https://github.com/criptografia-app/pqc-roadmap)) is
+  roadmap; **the demo shows fictional data only**.
+- [000007 — Verified ML-DSA](https://github.com/anthropics/crypto-notes/blob/main/notes/000007-verified-ml-dsa/README.md) — audit logs and
+  approval records a panel displays should be signed with a standard,
+  machine-checked scheme if they are ever to be evidence. Roadmap, not
+  implemented.
+
+What is true today: a labelled demo of logs, token costs, anomalies and
+API-key hygiene. No backend, no tracking, no real keys, no cryptography
+implemented in the panel itself.
 
 ## FAQ
 
